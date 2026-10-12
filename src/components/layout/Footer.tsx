@@ -40,7 +40,8 @@ export function Footer() {
     { label: footer.contactLabels.address, value: address },
     { label: footer.contactLabels.phone, value: phone, href: phone ? `tel:${phone.replace(/\s/g, "")}` : null },
     { label: footer.contactLabels.email, value: email, href: email ? `mailto:${email}` : null },
-  ];
+    // a line the client has not confirmed yet (the phone number) stays out of the live footer
+  ].filter((entry) => entry.value);
 
   return (
     <footer className="relative z-0 -mt-(--radius-sheet) overflow-clip bg-navy-900 text-white">

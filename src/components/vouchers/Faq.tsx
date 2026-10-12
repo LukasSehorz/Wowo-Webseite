@@ -55,20 +55,18 @@ export function Faq() {
 
           <div className="lg:sticky lg:top-[105px]">
             <h2 className="h3-std">{contact.heading}</h2>
-            <p className="mt-4 text-base leading-[1.6] text-steel-200">{contact.text}</p>
+            <p className="mt-4 text-base leading-[1.6] text-steel-200">{phone ? contact.text : contact.textEmailOnly}</p>
             <dl className="mt-8 space-y-6">
-              <div>
-                <dt className="eyebrow text-steel-200/70">{contact.phoneLabel}</dt>
-                <dd className="mt-1.5 text-[1.375rem] leading-tight font-medium md:text-2xl">
-                  {phone ? (
+              {phone ? (
+                <div>
+                  <dt className="eyebrow text-steel-200/70">{contact.phoneLabel}</dt>
+                  <dd className="mt-1.5 text-[1.375rem] leading-tight font-medium md:text-2xl">
                     <a href={`tel:${phone.replace(/\s/g, "")}`} className="link-quiet touch-target">
                       {phone}
                     </a>
-                  ) : (
-                    <Pending tone="dark" />
-                  )}
-                </dd>
-              </div>
+                  </dd>
+                </div>
+              ) : null}
               <div>
                 <dt className="eyebrow text-steel-200/70">{contact.emailLabel}</dt>
                 <dd className="mt-1.5 text-[1.375rem] leading-tight font-medium break-words md:text-2xl">

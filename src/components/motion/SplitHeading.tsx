@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useRef } from "react";
+import { keepEszett } from "@/components/ui/Eszett";
 import { MOTION_OK, SplitText, gsap, useGSAP } from "@/lib/gsap";
 
 type SplitHeadingProps = {
@@ -60,7 +61,7 @@ export function SplitHeading({ as = "h2", lines, onMedia = false, id, className 
               <br className="max-md:hidden" />
             </>
           ) : null}
-          {line}
+          {keepEszett(line)}
         </Fragment>
       ))}
     </Tag>

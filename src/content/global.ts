@@ -1,5 +1,6 @@
 // Copy deck section 0: texts shared by every page.
 
+import { site } from "@/config/site";
 import { typesetContent } from "@/lib/format";
 
 export const announcements = [
@@ -25,10 +26,10 @@ export const footer = typesetContent({
     email: "E-Mail",
   },
   notes: [
-    "Formthotics ist eine Marke der Foot Science International Ltd, Neuseeland. Die Brandmaier & Rauscher GbR ist ein unabhängiger Anbieter.",
+    `Formthotics ist eine Marke der Foot Science International Ltd, Neuseeland. Die ${site.name} ist ein unabhängiger Anbieter.`,
     "Einlagen ersetzen keine ärztliche Diagnose oder Therapie. Bei anhaltenden Beschwerden wenden Sie sich bitte an Ihre Ärztin oder Ihren Arzt.",
   ],
-  copyright: "© 2026 Brandmaier & Rauscher GbR",
+  copyright: `© 2026 ${site.name}`,
 });
 
 export const seo = {

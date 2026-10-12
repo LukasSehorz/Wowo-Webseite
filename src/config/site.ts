@@ -6,11 +6,12 @@ export type Pending = string | null;
 export const PENDING_LABEL = "Angabe folgt";
 
 export const site = {
-  name: "Brandmaier & Rauscher GbR",
+  // name of the partnership as given by the client (12.10.2026): imprint, privacy policy, footer
+  name: "Brandmaier Wolfgang und Rauscher Sebastian GbR",
   shortName: "Brandmaier & Rauscher",
   product: "Einlagen",
-  // TODO(client): final domain. Used for canonical URLs, sitemap and Open Graph.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  // Canonical URLs, sitemap and Open Graph. NEXT_PUBLIC_SITE_URL overrides it, e.g. for a staging copy.
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://br-einlagen.de",
   locale: "de_DE",
   lockup: {
     line1: "Brandmaier & Rauscher",
@@ -18,23 +19,19 @@ export const site = {
   },
   founders: ["Sebastian Rauscher", "Wolfgang Brandmaier"],
   contact: {
-    // TODO(client): street, postcode and city of the practice
-    address: null as Pending,
+    // non-breaking space: postcode and town stay on one line
+    address: "Berliner Straße 60, 84478\u00A0Waldkraiburg" as Pending,
     // TODO(client): phone number in international format, e.g. "+49 8638 123456"
     phone: null as Pending,
-    // TODO(client): contact e-mail address
-    email: null as Pending,
+    email: "kontakt@br-einlagen.de" as Pending,
   },
   legal: {
-    // TODO(client): VAT identification number, if there is one. Under § 19 UStG there is
-    // usually none, then this line stays empty and only `smallBusinessNote` is filled in.
-    vatId: null as Pending,
-    // TODO(client): confirm the wording of the small business rule for the imprint, e.g.
-    // „Kleinunternehmer nach § 19 UStG, es wird keine Umsatzsteuer ausgewiesen.“
-    smallBusinessNote: null as Pending,
-    // TODO(client): supervisory authority for the professional title
-    supervisoryAuthority: null as Pending,
+    // TODO(client): Wirtschafts-Identifikationsnummer (§ 139c AO) or VAT ID, only if the
+    // partnership has one. Both must then appear in the imprint (§ 5 Abs. 1 Nr. 6 DDG).
+    businessId: null as Pending,
   },
+  // web agency that runs hosting and mail delivery for the client (named in the privacy policy)
+  agency: "SvH Consulting (Sehorz Lukas, vom Hofe Jannik GbR), Orlfing 1, 84405 Dorfen",
   manufacturerUrl: "https://www.formthotics.com/de_de",
   // Therapist and retailer directory of the German distributor (ME & Friends AG). Only this
   // path works: /therapeutenverzeichnis/ answers with a 301 to the start page. The

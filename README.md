@@ -27,12 +27,12 @@ Die Seite läuft nicht statisch. Die Bestellanfrage auf `/gutscheine` nutzt eine
 
 | Variable | Wert |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Die endgültige Adresse der Seite, ohne Schrägstrich am Ende. Zuerst die Netlify-Adresse (z. B. `https://wowo-webseite.netlify.app`), nach dem Domainumzug die echte Domain |
+| `NEXT_PUBLIC_SITE_URL` | Nur für eine Testkopie. Ohne die Variable gilt `https://br-einlagen.de` |
 | `RESEND_API_KEY` | Schlüssel von [resend.com](https://resend.com), damit Bestellanfragen per Mail ankommen |
 | `ORDER_TO_EMAIL` | Postfach, das die Anfragen erhält |
 | `ORDER_FROM_EMAIL` | Bei Resend verifizierte Absenderadresse |
 
-Ohne die drei Resend-Variablen läuft das Formular im Demo-Modus: Der Absender sieht die Erfolgsmeldung, die Anfrage landet aber nur im Server-Log von Netlify und in keinem Postfach. Vor dem Livegang also unbedingt setzen und einmal testen.
+Ohne die Resend-Variablen meldet das Formular auf der Live-Seite einen Fehler und nennt die E-Mail-Adresse. Es kommt also keine Anfrage an. Die Variablen setzen, die Domain br-einlagen.de bei Resend bestätigen (DNS-Einträge bei IONOS) und einmal testen. `ORDER_DEMO=1` nie auf Netlify setzen.
 
 `NEXT_PUBLIC_SITE_URL` wird beim Build eingebacken. Nach einer Änderung dieser Variable muss ein neuer Deploy laufen (**Deploys → Trigger deploy → Clear cache and deploy site**).
 
@@ -48,12 +48,12 @@ Vor dem Livegang sind diese Punkte offen. Alles, was mit `TODO(client)` markiert
 
 | Variable | Pflicht | Wirkung |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | ja | Canonical-URLs, Sitemap, Open Graph. Ohne sie zeigen alle absoluten URLs auf `http://localhost:3000`; `next build` gibt dann eine Warnung aus. Beispiel: `https://www.beispiel.de` |
-| `RESEND_API_KEY` | für den Versand | API-Schlüssel von Resend. Fehlt er, läuft die Bestellanfrage im Demo-Modus: die Anfrage wird nur im Server-Log ausgegeben und der Absender sieht trotzdem die Erfolgsmeldung |
+| `NEXT_PUBLIC_SITE_URL` | nein | Canonical-URLs, Sitemap, Open Graph. Ohne sie gilt `https://br-einlagen.de` (`src/config/site.ts`), nur für eine Testkopie setzen |
+| `RESEND_API_KEY` | für den Versand | API-Schlüssel von Resend. Fehlt er, meldet das Formular auf der Live-Seite einen Fehler und verweist auf die E-Mail-Adresse. Den Demo-Modus (Anfrage nur im Server-Log, Erfolgsmeldung) gibt es nur in `next dev` oder mit `ORDER_DEMO=1` |
 | `ORDER_TO_EMAIL` | für den Versand | Postfach, das die Bestellanfragen erhält |
 | `ORDER_FROM_EMAIL` | empfohlen | Absenderadresse, die bei Resend verifiziert ist (sonst `onboarding@resend.dev`) |
 
-Der Demo-Modus schreibt personenbezogene Daten ins Server-Log. Für den Betrieb müssen die drei Versand-Variablen gesetzt sein.
+Der Demo-Modus schreibt personenbezogene Daten ins Server-Log, deshalb ist er auf der Live-Seite aus. Für den Betrieb müssen die drei Versand-Variablen gesetzt sein. Die Datenschutzerklärung (`src/content/legal.ts`) nennt Resend als Versanddienst. Wer einen anderen Weg wählt, muss sie anpassen.
 
 ### 2. Angaben des Kunden (`TODO(client)`)
 
@@ -63,7 +63,7 @@ Der Demo-Modus schreibt personenbezogene Daten ins Server-Log. Für den Betrieb 
 
 ### 3. Rechtliche Prüfung
 
-- `src/content/legal.ts`: Impressum (§ 5 DDG) und Datenschutzerklärung sind Platzhalter. Beide Seiten müssen vor dem Livegang juristisch geprüft und ausgefüllt werden; beide stehen auf `noindex`, bis sie fertig sind.
+- `src/content/legal.ts`: Impressum (§ 5 DDG) und Datenschutzerklärung sind seit 12.10.2026 ausgefüllt (Stand der Recherche und offene Punkte in der Projektakte). Offen sind Telefonnummer, Wirtschafts-Identifikationsnummer und eine anwaltliche Freigabe. Beide Seiten stehen auf `noindex`.
 - Formulierungen zu Studien und Wirkung wurden nach dem Heilmittelwerbegesetz gehalten (`_work/COPY.md`). Änderungen an diesen Texten bitte wieder prüfen lassen.
 
 ### 4. Echte Fotos

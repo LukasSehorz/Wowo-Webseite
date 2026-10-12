@@ -76,13 +76,18 @@ function compose(request: OrderRequest): string {
 
 /**
  * Pluggable delivery. With RESEND_API_KEY and ORDER_TO_EMAIL the request goes out through
- * Resend's REST API (ORDER_FROM_EMAIL must be a sender verified there). Without them the
- * request is logged on the server, so the flow can be demonstrated end to end.
+ * Resend's REST API (ORDER_FROM_EMAIL must be a sender verified there). Without them the live
+ * site reports a failure, so nobody sees a success view for a request that never arrives and no
+ * personal data ends up in the server log. The demo mode (request logged on the server) runs in
+ * `next dev` and with ORDER_DEMO=1, e.g. for the browser checks against `next start`.
  */
 async function deliver(request: OrderRequest): Promise<void> {
   const { RESEND_API_KEY: apiKey, ORDER_TO_EMAIL: to, ORDER_FROM_EMAIL: from } = process.env;
 
   if (!apiKey || !to) {
+    if (process.env.NODE_ENV === "production" && process.env.ORDER_DEMO !== "1") {
+      throw new Error("Kein Versand konfiguriert (RESEND_API_KEY, ORDER_TO_EMAIL)");
+    }
     console.info(`[Bestellanfrage] Demo-Modus, kein Versand konfiguriert\n${compose(request)}`);
     return;
   }

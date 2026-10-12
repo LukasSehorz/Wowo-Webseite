@@ -1,6 +1,7 @@
 // Copy deck section 3 (Gutscheine). Prices and tiers live in src/config/vouchers.ts.
 
 import type { IconName } from "@/components/ui/Icon";
+import { site } from "@/config/site";
 import { typesetContent } from "@/lib/format";
 
 /** § 19 UStG: the client shows no VAT, so every price on the site is a final price. */
@@ -76,7 +77,7 @@ export const configurator = typesetContent({
   consent: {
     before: "Ich habe die ",
     link: "Datenschutzerklärung",
-    after: " gelesen und bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden.",
+    after: " zur Kenntnis genommen.",
   },
   submit: "Bestellanfrage senden",
   pending: "Wird gesendet",
@@ -84,8 +85,8 @@ export const configurator = typesetContent({
     company: "Bitte geben Sie Ihr Unternehmen an.",
     contact: "Bitte nennen Sie eine Ansprechperson.",
     email: "Bitte geben Sie eine gültige E-Mail-Adresse an.",
-    consent: "Bitte bestätigen Sie die Datenschutzerklärung.",
-    send: "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns eine E-Mail.",
+    consent: "Bitte bestätigen Sie, dass Sie die Datenschutzerklärung zur Kenntnis genommen haben.",
+    send: `Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns eine E-Mail an ${site.contact.email}.`,
   },
   success: {
     heading: "Ihre Anfrage ist eingegangen",
@@ -99,6 +100,8 @@ export const configurator = typesetContent({
 export const contact = typesetContent({
   heading: "Lieber persönlich",
   text: "Sie erreichen uns telefonisch oder per E-Mail. Wir besprechen Anzahl, Ablauf und Termine mit Ihnen.",
+  // as long as no phone number is confirmed
+  textEmailOnly: "Sie erreichen uns per E-Mail. Wir besprechen Anzahl, Ablauf und Termine mit Ihnen.",
   phoneLabel: "Telefon",
   emailLabel: "E-Mail",
 });
