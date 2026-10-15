@@ -1,7 +1,6 @@
 // Frequently asked questions (copy deck 3.7).
 // Answers with a TODO(client) comment contain a value the client still has to confirm.
 
-import { site } from "@/config/site";
 import { typesetContent } from "@/lib/format";
 
 /** An answer may close with one link. `href` is skipped by `typesetContent`, the label is not. */
@@ -19,8 +18,8 @@ export const faq: FaqItem[] = typesetContent([
     question: "Wo findet die Anpassung statt?",
     // TODO(client): confirm location and on-site visits
     answer:
-      "In unserer Praxis in Waldkraiburg. Für größere Teams kommen wir nach Absprache in Ihr Unternehmen. Ihre Mitarbeitenden können den Gutschein auch bei einer Formthotics-Partnerpraxis in ihrer Nähe einlösen. Deutschlandweit sind das über 300 Praxen.",
-    link: { label: "Partnerpraxis suchen", href: site.partnerDirectoryUrl },
+      "In unserer Praxis in Waldkraiburg. Für größere Teams kommen wir nach Absprache in Ihr Unternehmen.",
+    // Einlösen bei Formthotics-Partnerpraxen ist vorerst raus (Kunde, 15.10.2026), bis es eine Vereinbarung gibt.
   },
   {
     question: "Wie lange dauert ein Termin?",

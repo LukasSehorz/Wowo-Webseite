@@ -171,7 +171,7 @@ export const privacy = {
     {
       heading: "Links zu anderen Webseiten",
       blocks: [
-        "Die Seite verlinkt auf andere Webseiten, etwa auf Studien bei doi.org, auf den Hersteller Formthotics und auf das Partnerverzeichnis des Vertriebs. Erst wenn Sie einen Link anklicken, verarbeitet der jeweilige Anbieter Ihre Daten, und zwar nach seiner eigenen Datenschutzerklärung.",
+        "Die Seite verlinkt auf andere Webseiten, etwa auf Studien bei doi.org und auf den Hersteller Formthotics. Erst wenn Sie einen Link anklicken, verarbeitet der jeweilige Anbieter Ihre Daten, und zwar nach seiner eigenen Datenschutzerklärung.",
       ],
     },
     {
