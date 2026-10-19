@@ -32,6 +32,8 @@ Die Seite läuft nicht statisch. Die Bestellanfrage auf `/gutscheine` nutzt eine
 | `ORDER_TO_EMAIL` | Postfach, das die Anfragen erhält |
 | `ORDER_FROM_EMAIL` | Bei Resend verifizierte Absenderadresse |
 
+**Stand 19.10.2026:** Das Formular öffnet das E-Mail-Programm des Besuchers mit einer fertigen Anfrage an `kontakt@br-einlagen.de` (`src/lib/order-mail.ts`), die Variablen unten werden derzeit nicht gebraucht. Für den Umstieg auf Resend im `Configurator` wieder `submitOrder` aus `app/gutscheine/actions.ts` einsetzen, die Erfolgstexte zurückstellen und Resend in der Datenschutzerklärung (`src/content/legal.ts`) ergänzen.
+
 Ohne die Resend-Variablen meldet das Formular auf der Live-Seite einen Fehler und nennt die E-Mail-Adresse. Es kommt also keine Anfrage an. Die Variablen setzen, die Domain br-einlagen.de bei Resend bestätigen (DNS-Einträge bei IONOS) und einmal testen. `ORDER_DEMO=1` nie auf Netlify setzen.
 
 `NEXT_PUBLIC_SITE_URL` wird beim Build eingebacken. Nach einer Änderung dieser Variable muss ein neuer Deploy laufen (**Deploys → Trigger deploy → Clear cache and deploy site**).

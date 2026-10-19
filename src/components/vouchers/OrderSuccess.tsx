@@ -1,17 +1,21 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
+import { TextLink } from "@/components/ui/TextLink";
+import { site } from "@/config/site";
 import { vouchers } from "@/config/vouchers";
 import { configurator } from "@/content/vouchers";
 import { formatNumber } from "@/lib/format";
 import { formatEuro, type OrderRequest } from "@/lib/order";
+import { orderMailHref } from "@/lib/order-mail";
 
 type OrderSuccessProps = { request: OrderRequest };
 
 const { success, summary, fields } = configurator;
 
-/** Replaces the form after a successful request: confirmation plus a copy of everything that was sent. */
+/** Replaces the form once the mail program was opened: what to do next, a way to reopen the e-mail and a copy of the request. */
 export function OrderSuccess({ request }: OrderSuccessProps) {
   const heading = useRef<HTMLHeadingElement>(null);
   const { quote: price } = request;
@@ -43,6 +47,16 @@ export function OrderSuccess({ request }: OrderSuccessProps) {
       </h3>
       <p className="mt-4 max-w-[640px] text-base leading-[1.6]">
         {success.text.replace("{responseTime}", vouchers.responseTime)}
+      </p>
+      <Button href={orderMailHref(request)} variant="outline" icon="arrow-right" className="mt-7">
+        {success.reopen}
+      </Button>
+      <p className="mt-4 max-w-[640px] text-[0.9375rem] leading-normal text-slate-500">
+        {success.fallback}{" "}
+        <TextLink href={`mailto:${site.contact.email}`} variant="cta">
+          {site.contact.email}
+        </TextLink>
+        .
       </p>
 
       <dl className="mt-9 grid gap-x-12 border-t border-line md:grid-cols-2">

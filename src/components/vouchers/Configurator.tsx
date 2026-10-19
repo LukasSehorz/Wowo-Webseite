@@ -3,7 +3,6 @@
 import clsx from "clsx";
 import { useInView } from "motion/react";
 import { useActionState, useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
-import { submitOrder } from "@/app/gutscheine/actions";
 import { SplitHeading } from "@/components/motion/SplitHeading";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
@@ -12,6 +11,7 @@ import { vouchers } from "@/config/vouchers";
 import { configurator } from "@/content/vouchers";
 import { formatNumber } from "@/lib/format";
 import { clampQuantity, quote, type OrderState } from "@/lib/order";
+import { orderFromForm } from "@/lib/order-mail";
 import { ConfigGroup } from "./ConfigGroup";
 import { OrderForm } from "./OrderForm";
 import { OrderSuccess } from "./OrderSuccess";
@@ -23,14 +23,14 @@ const labels = configurator.quantity;
 
 /**
  * Configurator and order request. One quantity drives stepper, direct input, slider, quick
- * picks, the active price tier and the summary. The form posts to a server action that
- * validates again and recalculates the price; its answer selects errors or the success view.
+ * picks, the active price tier and the summary. Submitting validates in the browser and opens the
+ * mail program with the prepared request (lib/order-mail.ts); the result selects errors or the success view.
  */
 export function Configurator() {
   const formId = useId();
   const section = useRef<HTMLElement>(null);
   const form = useRef<HTMLFormElement>(null);
-  const [state, formAction, pending] = useActionState(submitOrder, IDLE);
+  const [state, formAction, pending] = useActionState(orderFromForm, IDLE);
   const [quantity, setQuantity] = useState<number>(vouchers.quantity.default);
   // text of the direct input while it is being edited; `null` shows the quantity
   const [draft, setDraft] = useState<string | null>(null);

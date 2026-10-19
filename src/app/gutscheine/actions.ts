@@ -1,10 +1,12 @@
 "use server";
 
+// Not wired up at the moment: the configurator opens a prepared e-mail instead (orderFromForm in
+// lib/order-mail.ts). This action stays for the later switch to sending through Resend.
+
 import { site } from "@/config/site";
-import { finalPriceNote } from "@/content/vouchers";
 import {
   LIMITS,
-  formatEuro,
+  composeOrder,
   quote,
   validateOrder,
   type OrderRequest,
@@ -57,23 +59,6 @@ export async function submitOrder(previous: OrderState, data: FormData): Promise
   return { status: "success", request };
 }
 
-function compose(request: OrderRequest): string {
-  const { quote: price } = request;
-  return [
-    `Unternehmen: ${request.company}`,
-    `Ansprechperson: ${request.contact}`,
-    `E-Mail: ${request.email}`,
-    `Telefon: ${request.phone || "–"}`,
-    "",
-    `Anzahl der Gutscheine: ${price.quantity}`,
-    `Preis je Gutschein: ${formatEuro(price.pricePerVoucher)}`,
-    `Gesamt: ${formatEuro(price.total)}`,
-    finalPriceNote,
-    "",
-    `Nachricht: ${request.message || "–"}`,
-  ].join("\n");
-}
-
 /**
  * Pluggable delivery. With RESEND_API_KEY and ORDER_TO_EMAIL the request goes out through
  * Resend's REST API (ORDER_FROM_EMAIL must be a sender verified there). Without them the live
@@ -88,7 +73,7 @@ async function deliver(request: OrderRequest): Promise<void> {
     if (process.env.NODE_ENV === "production" && process.env.ORDER_DEMO !== "1") {
       throw new Error("Kein Versand konfiguriert (RESEND_API_KEY, ORDER_TO_EMAIL)");
     }
-    console.info(`[Bestellanfrage] Demo-Modus, kein Versand konfiguriert\n${compose(request)}`);
+    console.info(`[Bestellanfrage] Demo-Modus, kein Versand konfiguriert\n${composeOrder(request)}`);
     return;
   }
 
@@ -100,7 +85,7 @@ async function deliver(request: OrderRequest): Promise<void> {
       to: [to],
       reply_to: request.email,
       subject: `Bestellanfrage: ${request.quote.quantity} Gutscheine, ${request.company}`,
-      text: compose(request),
+      text: composeOrder(request),
     }),
   });
 

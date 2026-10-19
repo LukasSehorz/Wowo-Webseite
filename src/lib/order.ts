@@ -2,6 +2,7 @@
 // and the server action, so both always agree. All numbers come from config/vouchers.ts.
 
 import { tierForQuantity, vouchers } from "@/config/vouchers";
+import { finalPriceNote } from "@/content/vouchers";
 import { formatNumber } from "@/lib/format";
 
 export type Quote = {
@@ -69,4 +70,22 @@ export function validateOrder(values: OrderValues): Partial<Record<OrderField, t
   if (!EMAIL.test(values.email)) errors.email = true;
   if (!values.consent) errors.consent = true;
   return errors;
+}
+
+/** The request as plain text, for the e-mail. */
+export function composeOrder(request: OrderRequest): string {
+  const { quote: price } = request;
+  return [
+    `Unternehmen: ${request.company}`,
+    `Ansprechperson: ${request.contact}`,
+    `E-Mail: ${request.email}`,
+    `Telefon: ${request.phone || "–"}`,
+    "",
+    `Anzahl der Gutscheine: ${price.quantity}`,
+    `Preis je Gutschein: ${formatEuro(price.pricePerVoucher)}`,
+    `Gesamt: ${formatEuro(price.total)}`,
+    finalPriceNote,
+    "",
+    `Nachricht: ${request.message || "–"}`,
+  ].join("\n");
 }

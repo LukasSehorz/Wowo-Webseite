@@ -83,7 +83,7 @@ const mailLink = link(`mailto:${email}`, email);
 export const privacy = {
   // soft hyphen: the word may break on narrow screens
   heading: "Datenschutz\u00ADerklärung",
-  asOf: "Stand 12. Oktober 2026",
+  asOf: "Stand 19. Oktober 2026",
   sections: [
     {
       heading: "Verantwortlicher",
@@ -103,8 +103,8 @@ export const privacy = {
     {
       heading: "Betreuung, Hosting und Auslieferung der Webseite",
       blocks: [
-        `Die Webseite betreut für uns die Webagentur ${site.agency}. SvH Consulting betreibt die Seite über ihr Konto bei Netlify und versendet die Bestellanfragen über ihr Konto bei Resend. SvH Consulting ist dabei als Auftragsverarbeiter nach Art. 28 DSGVO für uns tätig, Netlify und Resend sind als weitere Auftragsverarbeiter eingebunden.`,
-        "Gehostet wird die Webseite bei Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA. Netlify liefert Seiten, Bilder und Videos über ein weltweites Servernetz aus und betreibt die Server-Funktion für das Bestellformular.",
+        `Die Webseite betreut für uns die Webagentur ${site.agency}. SvH Consulting betreibt die Seite über ihr Konto bei Netlify. SvH Consulting ist dabei als Auftragsverarbeiter nach Art. 28 DSGVO für uns tätig, Netlify ist als weiterer Auftragsverarbeiter eingebunden.`,
+        "Gehostet wird die Webseite bei Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA. Netlify liefert Seiten, Bilder und Videos über ein weltweites Servernetz aus.",
         "Bei jedem Aufruf verarbeitet Netlify technisch notwendige Daten, die Ihr Browser übermittelt. Dazu gehören die folgenden Angaben.",
         {
           list: [
@@ -139,7 +139,7 @@ export const privacy = {
         },
         "Wir nutzen die Angaben, um Ihre Anfrage zu bearbeiten, Ihnen ein Angebot zu senden und Rückfragen zu klären. Kommt ein Auftrag zustande, verarbeiten wir sie auch zu dessen Abwicklung. Fragen Sie für sich selbst an, etwa als Einzelunternehmer, ist Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Fragen Sie für ein Unternehmen an, ist Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt darin, Anfragen und Aufträge von Unternehmen zu bearbeiten.",
         "Mit dem Kästchen am Formular bestätigen Sie, dass Sie diese Datenschutzerklärung zur Kenntnis genommen haben. Das ist keine Einwilligung. Die Verarbeitung stützt sich auf die oben genannten Rechtsgrundlagen.",
-        "Die Angaben werden in der Server-Funktion bei Netlify verarbeitet und mit dem E-Mail-Versanddienst Resend an unser Postfach geschickt. Resend ist ein Dienst der Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA. Resend speichert die E-Mail und die Versanddaten 30 Tage und löscht sie danach.",
+        "Das Formular schickt Ihre Angaben an keinen Server. Ihr Browser prüft die Eingaben und öffnet Ihr E-Mail-Programm mit einer fertigen E-Mail an uns. Erst wenn Sie diese E-Mail selbst abschicken, erhalten wir Ihre Angaben. Dabei verarbeitet auch Ihr eigener E-Mail-Anbieter die Nachricht, und zwar nach seinen Bedingungen.",
         "Ohne die Pflichtangaben können wir Ihre Anfrage nicht bearbeiten. Gesetzlich oder vertraglich sind Sie zur Angabe nicht verpflichtet.",
         "Kommt kein Auftrag zustande, löschen wir Ihre Anfrage, sobald sie erledigt ist, spätestens sechs Monate nach dem letzten Kontakt. Kommt ein Auftrag zustande, bewahren wir die Unterlagen so lange auf, wie es das Steuerrecht verlangt (§ 147 AO), Geschäftsbriefe sechs Jahre und Buchungsbelege acht Jahre. Rechtsgrundlage dafür ist Art. 6 Abs. 1 lit. c DSGVO.",
       ],
@@ -149,19 +149,19 @@ export const privacy = {
       blocks: [
         "Schreiben Sie uns eine E-Mail, verarbeiten wir Ihre Adresse und den Inhalt der Nachricht, um Ihr Anliegen zu beantworten. Schreiben Sie für sich selbst und geht es um einen Auftrag oder eine Anfrage dazu, ist Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Schreiben Sie für ein Unternehmen oder in einer anderen Sache, ist Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt darin, Anfragen zu beantworten. Für die Speicherdauer gilt dasselbe wie bei der Bestellanfrage.",
         "Schicken Sie uns Angaben zu Ihrer Gesundheit, etwa vor einem Termin, verarbeiten wir sie nur, um Ihre Untersuchung und Versorgung vorzubereiten. Rechtsgrundlage ist Art. 9 Abs. 2 lit. h DSGVO in Verbindung mit § 22 Abs. 1 Nr. 1 lit. b BDSG. Am besten besprechen Sie solche Angaben erst im Termin.",
-        "Unser Postfach liegt bei der IONOS SE, Elgendorfer Straße 57, 56410 Montabaur. Dorthin gelangen auch die Bestellanfragen.",
+        "Unser Postfach liegt bei der IONOS SE, Elgendorfer Straße 57, 56410 Montabaur. Dorthin gelangen auch die Bestellanfragen aus dem Formular.",
       ],
     },
     {
       heading: "Empfänger und Übermittlung in die USA",
       blocks: [
-        "Empfänger Ihrer Daten sind unsere Auftragsverarbeiter SvH Consulting, Netlify, Resend und IONOS. Kommt ein Auftrag zustande, erhält gegebenenfalls unsere Steuerberatung die Unterlagen für die Buchhaltung. Darüber hinaus geben wir Daten nur weiter, wenn ein Gesetz es verlangt oder wenn wir Rechtsansprüche durchsetzen oder abwehren müssen.",
+        "Empfänger Ihrer Daten sind unsere Auftragsverarbeiter SvH Consulting, Netlify und IONOS. Kommt ein Auftrag zustande, erhält gegebenenfalls unsere Steuerberatung die Unterlagen für die Buchhaltung. Darüber hinaus geben wir Daten nur weiter, wenn ein Gesetz es verlangt oder wenn wir Rechtsansprüche durchsetzen oder abwehren müssen.",
         [
-          "Netlify und Resend sitzen in den USA und verarbeiten Daten auch dort. Beide sind nach dem EU-U.S. Data Privacy Framework zertifiziert. Für zertifizierte Unternehmen hat die EU-Kommission ein angemessenes Datenschutzniveau festgestellt (Angemessenheitsbeschluss vom 10. Juli 2023, Art. 45 DSGVO). Die Zertifizierung können Sie unter ",
+          "Netlify sitzt in den USA und verarbeitet Daten auch dort. Netlify ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Für zertifizierte Unternehmen hat die EU-Kommission ein angemessenes Datenschutzniveau festgestellt (Angemessenheitsbeschluss vom 10. Juli 2023, Art. 45 DSGVO). Die Zertifizierung können Sie unter ",
           link("https://www.dataprivacyframework.gov/list", "dataprivacyframework.gov"),
           " prüfen.",
         ],
-        "Zur Absicherung gelten zwischen SvH Consulting und beiden Anbietern außerdem die Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). Eine Kopie erhalten Sie auf Anfrage bei uns.",
+        "Zur Absicherung gelten zwischen SvH Consulting und Netlify außerdem die Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). Eine Kopie erhalten Sie auf Anfrage bei uns.",
       ],
     },
     {

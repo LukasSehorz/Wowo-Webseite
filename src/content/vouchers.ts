@@ -65,7 +65,7 @@ export const configurator = typesetContent({
     pricePerVoucher: "Preis je Gutschein",
     total: "Gesamt",
     vatNote: finalPriceNote,
-    note: "Unverbindliche Anfrage. Sie erhalten ein schriftliches Angebot, bevor eine Bestellung zustande kommt.",
+    note: "Unverbindliche Anfrage. Ihr E-Mail-Programm öffnet sich mit der fertigen Anfrage. Sie erhalten ein schriftliches Angebot, bevor eine Bestellung zustande kommt.",
   },
   fields: {
     company: "Unternehmen",
@@ -79,8 +79,8 @@ export const configurator = typesetContent({
     link: "Datenschutzerklärung",
     after: " zur Kenntnis genommen.",
   },
-  submit: "Bestellanfrage senden",
-  pending: "Wird gesendet",
+  submit: "Anfrage als E-Mail öffnen",
+  pending: "Wird vorbereitet",
   errors: {
     company: "Bitte geben Sie Ihr Unternehmen an.",
     contact: "Bitte nennen Sie eine Ansprechperson.",
@@ -89,9 +89,12 @@ export const configurator = typesetContent({
     send: `Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns eine E-Mail an ${site.contact.email}.`,
   },
   success: {
-    heading: "Ihre Anfrage ist eingegangen",
+    heading: "Bitte senden Sie die E-Mail ab",
     // `{responseTime}` comes from config/vouchers.ts, where the client confirms the period
-    text: "Wir melden uns innerhalb von {responseTime} mit einem Angebot. Eine Kopie Ihrer Angaben sehen Sie unten.",
+    text: `Ihr E-Mail-Programm hat sich mit der fertigen Anfrage an ${site.contact.email} geöffnet. Sobald Sie die E-Mail abschicken, melden wir uns innerhalb von {responseTime} mit einem Angebot. Ihre Angaben sehen Sie unten.`,
+    reopen: "E-Mail erneut öffnen",
+    // shown when no mail program opened
+    fallback: "Öffnet sich kein E-Mail-Programm, schreiben Sie uns direkt an",
   },
   // honeypot: hidden from people, tempting for bots
   honeypotLabel: "Website",
