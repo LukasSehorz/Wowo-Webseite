@@ -28,6 +28,7 @@ export const footer = typesetContent({
   notes: [
     `Formthotics ist eine Marke der Foot Science International Ltd, Neuseeland. Die ${site.name} ist ein unabhängiger Anbieter.`,
     "Einlagen ersetzen keine ärztliche Diagnose oder Therapie. Bei anhaltenden Beschwerden wenden Sie sich bitte an Ihre Ärztin oder Ihren Arzt.",
+    "Teile der Inhalte, vor allem einige Bilder, wurden mit Hilfe künstlicher Intelligenz erstellt.",
   ],
   copyright: `© 2026 ${site.name}`,
 });

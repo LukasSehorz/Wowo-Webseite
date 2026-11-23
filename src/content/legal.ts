@@ -70,6 +70,13 @@ export const imprint = {
       blocks: [{ lines: healthOffice }],
     },
     {
+      heading: "Hinweis zu KI-Inhalten",
+      blocks: [
+        "Teile der Inhalte dieser Webseite wurden mit Hilfe künstlicher Intelligenz erstellt. Das betrifft vor allem einige Bilder. Sie zeigen den Ablauf der Anpassung und die Einlagen beispielhaft.",
+        "Alle Inhalte haben wir vor der Veröffentlichung geprüft.",
+      ],
+    },
+    {
       heading: "Verbraucherstreitbeilegung",
       blocks: [
         "Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
