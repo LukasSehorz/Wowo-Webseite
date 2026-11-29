@@ -53,7 +53,7 @@ export function OrderSummary({ formId, price, pending }: SummaryProps) {
 
       <p className="source-line mt-5">{summary.vatNote}</p>
       <p className="source-line mt-1.5">{summary.note}</p>
-      {vouchers.pricesArePlaceholders ? <p className="source-line mt-1.5">{vouchers.placeholderNote}</p> : null}
+      {vouchers.showPriceNote ? <p className="source-line mt-1.5">{vouchers.priceNote}</p> : null}
 
       <Button
         type="submit"

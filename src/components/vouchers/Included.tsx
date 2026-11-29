@@ -37,13 +37,15 @@ export function Included() {
         <Reveal delay={0.1} className="lg:sticky lg:top-[105px]">
           <div className="rounded-stat bg-navy-900 p-8 text-white md:p-10">
             <p className="flex items-baseline gap-3">
-              <span className="text-lg leading-none text-steel-200">{included.price.prefix}</span>
+              {included.price.prefix ? (
+                <span className="text-lg leading-none text-steel-200">{included.price.prefix}</span>
+              ) : null}
               <span className="display-stat">{formatNumber(lowest)}&nbsp;€</span>
             </p>
             <p className="mt-4 text-[1.0625rem] leading-normal text-white/85">{included.price.unit}</p>
             <p className="mt-8 border-t border-line-dark pt-5 text-xs leading-normal text-steel-200">
               {included.price.note}
-              {vouchers.pricesArePlaceholders ? <span className="mt-1.5 block">{vouchers.placeholderNote}</span> : null}
+              {vouchers.showPriceNote ? <span className="mt-1.5 block">{vouchers.priceNote}</span> : null}
             </p>
           </div>
         </Reveal>

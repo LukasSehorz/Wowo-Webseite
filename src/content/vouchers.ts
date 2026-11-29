@@ -27,7 +27,7 @@ export const included = typesetContent({
     { id: "nachkontrolle", icon: "refresh", label: "Nachkontrolle", value: "Erneutes Anformen bei Druckstellen" },
   ] satisfies { id: string; icon: IconName; label: string; value: string }[],
   price: {
-    prefix: "ab",
+    prefix: "",
     unit: "je Gutschein",
     note: finalPriceNote,
   },
@@ -48,7 +48,7 @@ export const configurator = typesetContent({
   heading: "Anzahl wählen und anfragen",
   groups: {
     quantity: "Anzahl der Gutscheine",
-    tiers: "Staffelpreise",
+    tiers: "Preis",
     details: "Ihre Angaben",
     message: "Nachricht",
   },

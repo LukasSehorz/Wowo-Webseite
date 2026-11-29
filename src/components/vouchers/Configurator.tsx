@@ -40,9 +40,6 @@ export function Configurator() {
 
   const price = quote(quantity);
   const done = state.status === "success";
-  // React resets a form after its action. Controlled radios then fall back to the `checked` they were
-  // mounted with, so the tier group is re-created per attempt and always mounts with the current choice.
-  const attempt = state.status === "success" ? 0 : state.attempt;
 
   // After a rejected submit the first problem receives focus. `focus()` alone scrolls the field
   // only just into view, where the fixed action bar covers it on small screens, so the field is
@@ -83,10 +80,6 @@ export function Configurator() {
     if (!step) return;
     event.preventDefault();
     change(quantity + step);
-  };
-
-  const selectTier = (tierMin: number, tierMax: number | null) => {
-    if (quantity < tierMin || (tierMax !== null && quantity > tierMax)) change(tierMin);
   };
 
   return (
@@ -183,30 +176,15 @@ export function Configurator() {
                 </div>
               </ConfigGroup>
 
-              <ConfigGroup
-                index={2}
-                title={configurator.groups.tiers}
-                role="radiogroup"
-                note={vouchers.pricesArePlaceholders ? vouchers.placeholderNote : undefined}
-              >
-                <div key={attempt} className="grid grid-cols-2 gap-3 xl:grid-cols-4">
-                  {vouchers.tiers.map((tier) => (
-                    <label key={tier.id} className="option flex-col px-4 py-4 md:px-5">
-                      <input
-                        type="radio"
-                        name="tier"
-                        value={tier.id}
-                        checked={price.tierId === tier.id}
-                        onChange={() => selectTier(tier.min, tier.max)}
-                        className="sr-only"
-                      />
-                      <span className="text-sm leading-tight text-slate-500">{tier.label}</span>
-                      <span className="mt-2 text-[1.375rem] leading-none font-semibold tracking-[-0.025em] whitespace-nowrap tabular-nums">
-                        {formatNumber(tier.pricePerVoucher)}&nbsp;€
-                      </span>
-                      <span className="source-line mt-1.5">{configurator.perVoucher}</span>
-                    </label>
-                  ))}
+              <ConfigGroup index={2} title={configurator.groups.tiers}>
+                <div className="option flex-col items-start px-4 py-4 md:px-5">
+                  <span className="text-[1.375rem] leading-none font-semibold tracking-[-0.025em] whitespace-nowrap tabular-nums">
+                    {formatNumber(price.pricePerVoucher)}&nbsp;€
+                  </span>
+                  <span className="source-line mt-1.5">{configurator.perVoucher}</span>
+                  {vouchers.showPriceNote ? (
+                    <span className="mt-3 text-sm leading-snug text-slate-500">{vouchers.priceNote}</span>
+                  ) : null}
                 </div>
               </ConfigGroup>
 
