@@ -87,3 +87,25 @@ Photo processing (script: `_work/tools/media-photo.sh`): CDN download at up to 3
 - **Handing over a voucher in a workplace** – not available without the cheesy handshake/thumbs-up look; `team-conversation.jpg` and `work-production-line.jpg` cover the employer page instead.
 - **Retail staff shown anonymously** (from behind / legs only) in good quality – not found; `tile-handel.jpg` shows a recognisable person.
 - Everything depicts anonymous stock models, not the founders, their practice or the football club – a short own shoot (hands fitting an insole, the thermoforming step, the pitch-side physio bag) would lift the site more than any further stock search.
+
+## Original photos from Formthotics (01.12.2026)
+
+On the client's request the images that show insoles or the heater now use original photos from the manufacturer
+(https://www.formthotics.com, image host a.storyblok.com/f/303537). Nothing in them was generated or retouched.
+Only crops, resizing, one cut-out (`product-side.png`, colour separation from the plain backdrop) and calm backdrop
+extensions at the edges (`step-2-erwaermen.jpg` top and left, `about-hero.jpg` right). The scripts in
+`_work/media/formthotics/` assert that the pixels with insoles, heater, shoes and hands stay identical to the source.
+
+| File | Source photo |
+|---|---|
+| `fitting-hands.jpg` | step-1.jpg |
+| `product-side.png` | mould-to-feet.png ("Before fitting" insole) |
+| `feature-thermoformbar.jpg` | formthotics-medical.jpg |
+| `feature-gefraest.jpg` | foam.jpg |
+| `feature-fersenschale.jpg` | ori-dual-medium.jpg |
+| `feature-justierbar.jpg` | step-3.jpg |
+| `step-2-erwaermen.jpg` | heater-shoe-green-light.jpg |
+| `about-hero.jpg` | single-medium-trimming.jpg |
+
+Usage rights: the client is a Formthotics provider and offered the manufacturer's example images. Written confirmation
+from Formthotics or the German distributor is still open.

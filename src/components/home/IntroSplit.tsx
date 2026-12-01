@@ -38,11 +38,11 @@ export function IntroSplit() {
         <div className="flex flex-col items-center justify-center text-center">
           <SplitHeading id="intro-heading" lines={intro.headline} className="display display-h2-column max-w-[640px]" />
           <Reveal className="mt-5 w-full">
-            {/* The PNG has generous transparent margins: the frame crops them to the insole. */}
+            {/* Cut-out of an original Formthotics photo, shown whole. */}
             <AnchorLink
               href={intro.link.href}
               tabIndex={-1}
-              className="relative mx-auto block aspect-[1859/470] w-full max-w-[662px]"
+              className="relative mx-auto block aspect-[1107/752] w-full max-w-[300px] md:max-w-[400px]"
             >
               <Image
                 src={intro.product.src}
@@ -50,7 +50,7 @@ export function IntroSplit() {
                 fill
                 quality={90}
                 sizes="(min-width: 1024px) 46vw, 92vw"
-                className="object-cover object-[50%_56%] transition-transform duration-500 ease-ui hover:scale-[1.02]"
+                className="object-contain transition-transform duration-500 ease-ui hover:scale-[1.02]"
               />
             </AnchorLink>
           </Reveal>

@@ -25,7 +25,7 @@ export const founders: Founder[] = typesetContent([
     role: "Physiotherapeut, Gründer",
     tone: "navy",
     image: null,
-    bio: "Sebastian Rauscher ist seit 2012 Physiotherapeut und seit 2018 in Manueller Therapie zertifiziert. Von 2018 bis 2024 unterrichtete er im Lehrteam der FAMP. Seit 2024 führt er seine eigene Privatpraxis für Physiotherapie.",
+    bio: "Sebastian Rauscher ist seit 2012 Physiotherapeut und seit 2018 in Manueller Therapie zertifiziert. Von 2018 bis 2024 unterrichtete er im Lehrteam der FAMP. Seit 2022 führt er seine eigene Privatpraxis für Physiotherapie.",
     qualifications: [
       "Physiotherapeut",
       "Sektoraler Heilpraktiker (Physiotherapie)",
@@ -45,7 +45,7 @@ export const founders: Founder[] = typesetContent([
         period: "2018 bis 2024",
         text: "Lehrteam Manuelle Therapie und Lehrteam Funktionelle Schuheinlagen der FAMP",
       },
-      { period: "2024", text: "Gründung der eigenen Privatpraxis für Physiotherapie" },
+      { period: "2022", text: "Gründung der eigenen Privatpraxis für Physiotherapie" },
       { period: "2026", text: "Fortführung der GbR mit Wolfgang Brandmaier" },
     ],
   },

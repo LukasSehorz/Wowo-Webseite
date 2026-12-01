@@ -9,9 +9,9 @@ export const aboutHero = typesetContent({
   text: "Hinter Brandmaier & Rauscher stehen zwei Physiotherapeuten mit zusammen 20 Jahren Berufserfahrung. Wir passen Einlagen so an, wie wir behandeln. Am Anfang steht die Untersuchung.",
   image: {
     src: "/media/images/about-hero.jpg",
-    alt: "Praxisraum mit hellblauen Einlagen, Sneakern und Warmluftgerät auf einer Holzbank, im Hintergrund arbeitet ein Therapeut an der Behandlungsliege",
-    // keeps the bench with insoles and the therapist in the 4:3 crop on small screens
-    position: "62% 50%",
+    alt: "Eine Therapeutin schneidet eine blaue Formthotics Einlage zu, dahinter steht das Formthotics Wärmegerät",
+    // keeps heater and insole in the 4:3 crop on small screens
+    position: "12% 50%",
   },
 });
 
