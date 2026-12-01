@@ -90,7 +90,7 @@ const mailLink = link(`mailto:${email}`, email);
 export const privacy = {
   // soft hyphen: the word may break on narrow screens
   heading: "Datenschutz\u00ADerklärung",
-  asOf: "Stand 19. Oktober 2026",
+  asOf: "Stand 1. Dezember 2026",
   sections: [
     {
       heading: "Verantwortlicher",
@@ -123,7 +123,7 @@ export const privacy = {
           ],
         },
         "Ohne diese Daten kann die Seite nicht ausgeliefert werden. Zweck ist, die Webseite auszuliefern, ihre Sicherheit und Stabilität zu gewährleisten und Angriffe zu erkennen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in einer sicheren und funktionsfähigen Webseite (Erwägungsgrund 49 DSGVO).",
-        "Netlify nutzt die Zugriffsprotokolle nur für Auslieferung und Sicherheit und löscht sie nach kurzer Zeit automatisch. Wir selbst werten sie nicht aus. Protokolle der Server-Funktion bewahrt Netlify höchstens sieben Tage auf.",
+        "Netlify nutzt die Zugriffsprotokolle für Auslieferung und Sicherheit der Webseite. Wir selbst werten sie nicht aus. Die Speicherdauer dieser Protokolle legt Netlify fest. Eine feste Frist nennt Netlify öffentlich nicht. Nach den Angaben von Netlify bleiben die Daten nur so lange gespeichert, wie es für diese Zwecke und für gesetzliche Pflichten erforderlich ist. Danach löscht Netlify sie. Protokolle der Server-Funktion bewahrt Netlify höchstens sieben Tage auf.",
         "Netlify verarbeitet Daten auch in den USA, dazu mehr im Abschnitt „Empfänger und Übermittlung in die USA“.",
       ],
     },
