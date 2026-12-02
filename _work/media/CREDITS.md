@@ -92,20 +92,22 @@ Photo processing (script: `_work/tools/media-photo.sh`): CDN download at up to 3
 
 On the client's request the images that show insoles or the heater now use original photos from the manufacturer
 (https://www.formthotics.com, image host a.storyblok.com/f/303537). Nothing in them was generated or retouched.
-Only crops, resizing, one cut-out (`product-side.png`, colour separation from the plain backdrop) and calm backdrop
-extensions at the edges (`step-2-erwaermen.jpg` top and left, `about-hero.jpg` right). The scripts in
+Only crops, resizing, one cut-out (`product-side-original.png`, colour separation from the plain backdrop) and calm backdrop
+extensions at the edges (`step-2-erwaermen-original.jpg` top and left, `about-hero-original.jpg` right). The scripts in
 `_work/media/formthotics/` assert that the pixels with insoles, heater, shoes and hands stay identical to the source.
 
 | File | Source photo |
 |---|---|
-| `fitting-hands.jpg` | step-1.jpg |
-| `product-side.png` | mould-to-feet.png ("Before fitting" insole) |
-| `feature-thermoformbar.jpg` | formthotics-medical.jpg |
-| `feature-gefraest.jpg` | foam.jpg |
-| `feature-fersenschale.jpg` | ori-dual-medium.jpg |
-| `feature-justierbar.jpg` | step-3.jpg |
-| `step-2-erwaermen.jpg` | heater-shoe-green-light.jpg |
-| `about-hero.jpg` | single-medium-trimming.jpg |
+| `fitting-hands-original.jpg` | step-1.jpg |
+| `product-side-original.png` | mould-to-feet.png ("Before fitting" insole) |
+| `feature-thermoformbar-original.jpg` | formthotics-medical.jpg |
+| `feature-gefraest-original.jpg` | foam.jpg |
+| `feature-fersenschale-original.jpg` | ori-dual-medium.jpg |
+| `feature-justierbar-original.jpg` | step-3.jpg |
+| `step-2-erwaermen-original.jpg` | heater-shoe-green-light.jpg |
+| `about-hero-original.jpg` | single-medium-trimming.jpg |
 
 Usage rights: the client is a Formthotics provider and offered the manufacturer's example images. Written confirmation
 from Formthotics or the German distributor is still open.
+
+Am 02.12.2026 umbenannt in *-original.*: Netlify liefert Bilder mit einem Jahr Zwischenspeicher aus (immutable). Gleiche Namen hätten auf Handys mit gespeicherten alten Bildern weiter die KI-Bilder gezeigt. Die Skripte in formthotics/ schreiben noch die alten Namen.

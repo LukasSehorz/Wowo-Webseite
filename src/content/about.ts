@@ -8,7 +8,7 @@ export const aboutHero = typesetContent({
   headline: ["Erst der Befund,", "dann die Einlage"],
   text: "Hinter Brandmaier & Rauscher stehen zwei Physiotherapeuten mit zusammen 20 Jahren Berufserfahrung. Wir passen Einlagen so an, wie wir behandeln. Am Anfang steht die Untersuchung.",
   image: {
-    src: "/media/images/about-hero.jpg",
+    src: "/media/images/about-hero-original.jpg",
     alt: "Eine Therapeutin schneidet eine blaue Formthotics Einlage zu, dahinter steht das Formthotics Wärmegerät",
     // keeps heater and insole in the 4:3 crop on small screens
     position: "12% 50%",

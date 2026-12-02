@@ -25,7 +25,7 @@ export const faq: FaqItem[] = typesetContent([
     question: "Wie lange dauert ein Termin?",
     // TODO(client): confirm the duration per person
     answer:
-      "Der Heizzyklus dauert drei Minuten, das Anformen 30 Sekunden. Mit Untersuchung und Kontrolle planen wir pro Person etwa eine halbe Stunde ein.",
+      "Der Heizzyklus dauert drei Minuten. Danach formen sich die Einlagen an, während Sie sich in den Schuhen bewegen. Mit Untersuchung und Kontrolle planen wir pro Person etwa eine halbe Stunde ein.",
   },
   {
     question: "Welche Schuhe eignen sich?",

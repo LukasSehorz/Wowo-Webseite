@@ -30,7 +30,7 @@ export const fitting = typesetContent({
       title: "Erwärmen",
       text: "Die Einlagen liegen im Schuh, ein Warmluftgerät erwärmt beides zusammen. Der Heizzyklus dauert drei Minuten.",
       image: {
-        src: "/media/images/step-2-erwaermen.jpg",
+        src: "/media/images/step-2-erwaermen-original.jpg",
         alt: "Zwei Sportschuhe stecken kopfüber auf dem Formthotics Wärmegerät, ein Finger drückt den Startknopf",
         position: "100% 50%",
       },
@@ -38,10 +38,10 @@ export const fitting = typesetContent({
     {
       id: "anformen",
       title: "Anformen",
-      text: "Sie ziehen die warmen Schuhe an und stehen 30 Sekunden mit leicht gebeugten Knien. Beim Abkühlen übernimmt der Schaum die Form von Fuß und Schuh.",
+      text: "Sie ziehen die Schuhe mit den warmen Einlagen an und machen das, wofür Sie die Schuhe brauchen. Fußballer spielen Fußball, im Alltag gehen Sie einfach los. So formt sich die Einlage unter Belastung an Ihren Fuß an. Orthopädische Einlagen entstehen meist im Stehen.",
       image: {
         src: "/media/images/step-3-anformen.jpg",
-        alt: "Eine Person steht mit leicht gebeugten Knien in Sneakern, der Therapeut führt das Knie",
+        alt: "Eine Person in Sneakern beim Anformen der Einlagen, der Therapeut führt das Knie",
         position: "60% 50%",
       },
     },

@@ -22,13 +22,13 @@ export const hero = typesetContent({
 
 export const intro = typesetContent({
   image: {
-    src: "/media/images/fitting-hands.jpg",
+    src: "/media/images/fitting-hands-original.jpg",
     alt: "Hände schieben eine blaue Formthotics Einlage in einen schwarzen Sportschuh",
   },
   caption: ["Thermische Anpassung", "direkt im eigenen Schuh"],
   headline: ["Vorgeformt.", "Dann angeformt."],
   product: {
-    src: "/media/images/product-side.png",
+    src: "/media/images/product-side-original.png",
     alt: "Formthotics Einlage vor der Anpassung, rote Oberseite und blaue Grundschicht",
     width: 1107,
     height: 752,
@@ -153,25 +153,25 @@ export const technology = typesetContent({
     {
       title: "Thermoformbar",
       text: "Der Formax-Schaum wird bei niedriger Temperatur formbar und behält nach dem Abkühlen die Form Ihres Fußes.",
-      image: "/media/images/feature-thermoformbar.jpg",
+      image: "/media/images/feature-thermoformbar-original.jpg",
       alt: "Ein Fuß senkt sich auf eine Formthotics Einlage, die eine Hand hält",
     },
     {
       title: "Aus dem Block gefräst",
       text: "Jede Einlage wird dreidimensional aus einem Schaumblock gefräst. Das ergibt eine gleichmäßige Dichte, ganz ohne harte Schale.",
-      image: "/media/images/feature-gefraest.jpg",
+      image: "/media/images/feature-gefraest-original.jpg",
       alt: "Gestapelte Platten aus blauem Formthotics Schaum",
     },
     {
       title: "Tiefe Fersenschale",
       text: "Sie umschließt die Ferse und verteilt den Druck vom Fersenbein auf eine größere Fläche.",
-      image: "/media/images/feature-fersenschale.jpg",
+      image: "/media/images/feature-fersenschale-original.jpg",
       alt: "Zwei Hände halten eine rote Formthotics Einlage, die Fersenschale ist gut zu sehen",
     },
     {
       title: "Fein justierbar",
       text: "Keile, Pelotten und Fersenerhöhungen ergänzen die Einlage, wenn der Befund es erfordert. Der Schaum lässt sich später erneut anformen.",
-      image: "/media/images/feature-justierbar.jpg",
+      image: "/media/images/feature-justierbar-original.jpg",
       alt: "Hände kleben ein rotes Zusatzpolster an die Ferse einer blauen Formthotics Einlage",
     },
   ],
