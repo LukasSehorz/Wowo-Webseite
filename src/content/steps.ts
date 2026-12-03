@@ -30,9 +30,9 @@ export const fitting = typesetContent({
       title: "Erwärmen",
       text: "Die Einlagen liegen im Schuh, ein Warmluftgerät erwärmt beides zusammen. Der Heizzyklus dauert drei Minuten.",
       image: {
-        src: "/media/images/step-2-erwaermen-original.jpg",
-        alt: "Zwei Sportschuhe stecken kopfüber auf dem Formthotics Wärmegerät, ein Finger drückt den Startknopf",
-        position: "100% 50%",
+        src: "/media/images/step-2-erwaermen-brandhub.jpg",
+        alt: "Zwei Skischuhe stecken kopfüber auf dem Formthotics Wärmegerät, davor liegen gelbe Einlagen",
+        position: "95% 50%",
       },
     },
     {

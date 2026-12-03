@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const dataUri = (file, type) => `data:${type};base64,${readFileSync(join(root, file)).toString('base64')}`;
-const photo = dataUri('public/media/images/fitting-hands-original.jpg', 'image/jpeg');
+const photo = dataUri('public/media/images/fitting-hands-brandhub.jpg', 'image/jpeg');
 const logo = dataUri('public/brand/logo-full-white.png', 'image/png');
 
 const html = `<!doctype html><html><body style="margin:0">

@@ -42,7 +42,7 @@ export function IntroSplit() {
             <AnchorLink
               href={intro.link.href}
               tabIndex={-1}
-              className="relative mx-auto block aspect-[1107/752] w-full max-w-[300px] md:max-w-[400px]"
+              className="relative mx-auto block aspect-[669/539] w-full max-w-[300px] md:max-w-[400px]"
             >
               <Image
                 src={intro.product.src}

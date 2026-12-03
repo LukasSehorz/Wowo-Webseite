@@ -35,16 +35,16 @@ Documentary style, consistent wardrobe (navy polo, olive trousers), no faces, no
 
 | File | Size | Content | Use |
 | --- | --- | --- | --- |
-| `fitting-hands-original.jpg` | 2048×1536 (4:3) | Therapist's hands sliding a light blue insole into a grey sneaker on a wooden bench, olive wall behind | **Home 1.2 intro card**. Caption bottom left sits on the wooden bench area |
+| `fitting-hands-brandhub.jpg` | 2048×1536 (4:3) | Therapist's hands sliding a light blue insole into a grey sneaker on a wooden bench, olive wall behind | **Home 1.2 intro card**. Caption bottom left sits on the wooden bench area |
 | `step-1-untersuchen.jpg` | 2048×1152 | Therapist kneeling, hands on a standing patient's heel, dark calm left third | **Home 1.7 step 1** |
-| `step-2-erwaermen-original.jpg` | 2048×1152 | Sneakers upside down on a white warm-air device, finger on the button, calm left half | **Home 1.7 step 2** |
+| `step-2-erwaermen-brandhub.jpg` | 2048×1152 | Sneakers upside down on a white warm-air device, finger on the button, calm left half | **Home 1.7 step 2** |
 | `step-3-anformen.jpg` | 2048×1152 | Person standing in sneakers, knees slightly bent, therapist guiding the knee, calm left third | **Home 1.7 step 3** |
 | `step-4-kontrollieren.jpg` | 2048×1152 | Person walking away down the practice corridor, therapist's shoulder blurred in the foreground right | **Home 1.7 step 4** |
 | `feature-thermoformbar-original.jpg` | 2048² | Hands flexing a warm light blue insole, pale steel studio backdrop | Home 1.6 column 1 |
-| `feature-gefraest-original.jpg` | 2048² | Macro of the milled contour next to a raw foam block | Home 1.6 column 2 |
+| `feature-gefraest-brandhub.jpg` | 2048² | Macro of the milled contour next to a raw foam block | Home 1.6 column 2 |
 | `feature-fersenschale-original.jpg` | 2048² | Rear three-quarter view into the deep heel cup | Home 1.6 column 3 |
-| `feature-justierbar-original.jpg` | 2048² | Flat-lay of insole underside with wedges, pad and heel raiser | Home 1.6 column 4 |
-| `about-hero-original.jpg` | 2400×1029 (21:9) | Practice interior, insoles, sneakers and device on a bench, therapist at work in the blurred background seen from behind | **Über uns 2.2 hero image** |
+| `feature-justierbar-brandhub.jpg` | 2048² | Flat-lay of insole underside with wedges, pad and heel raiser | Home 1.6 column 4 |
+| `about-hero-brandhub.jpg` | 2400×1029 (21:9) | Practice interior, insoles, sneakers and device on a bench, therapist at work in the blurred background seen from behind | **Über uns 2.2 hero image** |
 | `about-detail.jpg` | 1536×2048 (3:4) | Therapist's hands examining the sole of a foot on a treatment table | **Über uns 2.4 story image** (crop to 4:5) |
 | `insole-in-hands.jpg` | 1536×1024 | Hands holding a dark blue insole, grey sneaker in the background | Spare (Gutscheine, leistungsumfang) |
 | `product-side-original.png` | 1859×784, transparent | Side view of one light blue insole, heel right | **Home 1.2 cut-out**, Gutscheine 3.4 |
@@ -80,4 +80,4 @@ Further stock photos, free to use where they help (do not force them in):
 
 ## Open Graph
 
-Create `src/app/opengraph-image.jpg` (1200×630) from `fitting-hands-original.jpg` with the white logo bottom left, or generate it with `next/og` using the display voice on the brand gradient.
+Create `src/app/opengraph-image.jpg` (1200×630) from `fitting-hands-brandhub.jpg` with the white logo bottom left, or generate it with `next/og` using the display voice on the brand gradient.
