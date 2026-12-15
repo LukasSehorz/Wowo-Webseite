@@ -21,8 +21,8 @@ export const site = {
   contact: {
     // non-breaking space: postcode and town stay on one line
     address: "Berliner Straße 60, 84478\u00A0Waldkraiburg" as Pending,
-    // TODO(client): phone number in international format, e.g. "+49 8638 123456"
-    phone: null as Pending,
+    // from the Formthotics dealer directory, entered on Lukas' instruction (15.12.2026)
+    phone: "0175 2710380" as Pending,
     email: "kontakt@br-einlagen.de" as Pending,
   },
   legal: {
