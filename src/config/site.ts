@@ -21,8 +21,8 @@ export const site = {
   contact: {
     // non-breaking space: postcode and town stay on one line
     address: "Berliner Straße 60, 84478\u00A0Waldkraiburg" as Pending,
-    // from the Formthotics dealer directory, entered on Lukas' instruction (15.12.2026)
-    phone: "0175 2710380" as Pending,
+    // correct number from Lukas (15.12.2026), replaces the dealer-directory mobile number
+    phone: "08638 8733999" as Pending,
     email: "kontakt@br-einlagen.de" as Pending,
   },
   legal: {
