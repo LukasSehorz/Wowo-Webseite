@@ -70,6 +70,9 @@ type LegalBlockViewProps = {
 
 /** One block of legal copy: paragraph, address block (one line each), bulleted list or highlighted box. */
 export function LegalBlockView({ block, inline = false }: LegalBlockViewProps) {
+  if (typeof block === "object" && "sub" in block) {
+    return <h3 className="pt-3 text-base font-semibold leading-[1.5] hyphens-manual">{block.sub}</h3>;
+  }
   if (typeof block === "object" && "box" in block) {
     return (
       <aside className="rounded-stat bg-mist px-6 py-5 md:px-7 md:py-6">
